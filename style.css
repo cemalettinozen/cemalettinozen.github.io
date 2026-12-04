@@ -7,3 +7,15 @@
 .book-card{display:grid;grid-template-columns:280px 1fr;gap:55px;align-items:center;padding:35px;margin-bottom:28px;border:1px solid var(--line);background:var(--white)}.book-cover{aspect-ratio:2/3;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#eee;box-shadow:0 20px 40px rgba(0,0,0,.12)}.book-cover img{width:100%;height:100%;object-fit:cover}.book-info>p:not(.book-meta){color:var(--muted);max-width:650px}.book-meta{color:var(--muted);font-size:.9rem;text-transform:uppercase;letter-spacing:.12em}dl{margin:28px 0}dl div{display:flex;gap:20px;padding:9px 0;border-bottom:1px solid var(--line)}dt{width:90px;color:var(--muted)}dd{margin:0}.text-link{color:var(--accent);font-weight:600}
 .email{font-family:"DM Serif Display",Georgia,serif;font-size:2rem}.email a{color:var(--accent)}footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:20px}
 @media(max-width:720px){.nav{align-items:flex-start;padding:18px 0;flex-direction:column}nav{gap:16px;flex-wrap:wrap}.hero-inner{padding:80px 0}h1{font-size:clamp(3.5rem,18vw,5.5rem)}.section{padding:75px 0}.book-card{grid-template-columns:1fr;gap:30px;padding:22px}.book-cover{width:min(280px,100%)}.footer-inner{flex-direction:column}}
+/* --- Satın alma bloğu, sosyal simgeler (eklenti) --- */
+.social-link{display:inline-flex;align-items:center}.social-link svg{width:19px;height:19px}.social-link:hover{color:var(--accent)}
+.button-small{padding:10px 18px;font-size:.92rem;border:0;cursor:pointer;font-family:inherit}
+.button-outline{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.buy{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.buy-title{margin:0 0 6px;font-family:"DM Serif Display",Georgia,serif;font-size:1.5rem;color:var(--ink)}
+.book-info .buy-text{margin:0 0 10px}
+.book-info .search-term{margin:0 0 16px;max-width:none}.search-term strong{font-size:1.05rem;color:var(--ink);overflow-wrap:anywhere}
+.buy-actions{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 22px}
+.store-band{display:block;width:100%;max-width:560px;height:auto;border:1px solid var(--line)}
+@media(max-width:720px){.social-link svg{width:21px;height:21px}}
+@media(max-width:720px){.store-band{max-width:340px}}
